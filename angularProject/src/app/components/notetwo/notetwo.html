@@ -1,1 +1,21 @@
-<p>notetwo works!</p>
+<section>
+    <article class="artInput">
+        @if(isEditVisible == true){
+            <input type="text" [maxlength]="maxTitle" [(ngModel)]="title">
+            <input type="text" [maxLength]="maxSubtitle" [(ngModel)]="subTitle">
+            <textarea name="text" id="text" [maxlength]="maxText" [(ngModel)]="noteText"></textarea>
+        }
+    </article>
+    <article class="artOutput">
+        <h1>{{title}}</h1>
+        <h2>{{subTitle}}</h2>
+        <p>{{noteText}}</p>
+    </article>
+</section>
+<button (click)="toggleEdit()">
+    @if(isEditVisible == false){
+        Begin edit} 
+    @else {
+        Stop edit
+    }
+</button>

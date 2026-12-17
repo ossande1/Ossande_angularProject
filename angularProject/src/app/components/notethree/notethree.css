@@ -1,0 +1,30 @@
+section{
+    display: flex; 
+    flex-direction: row;
+}
+
+.artInput{
+    display: block; 
+    display: flex;
+    flex-direction: column;
+    padding: 20px; 
+}
+
+.artOutput{
+    display: block; 
+    padding: 20px;
+}
+
+input{
+    margin-right: 35vw;
+}
+
+textarea{
+    width: 40vw;
+    height: 50vh;
+    resize: none;
+}
+
+p{
+    overflow-wrap: anywhere;
+}
